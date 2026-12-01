@@ -9,9 +9,9 @@ APK, so it cannot be built or installed yet.
 
 The planned app is a music tracker and digital audio workstation. It should own
 its sequencing UI, session data, and export workflow in an independent Android
-project. Android SAF is the baseline for assets and exports. Planned file access
-should use `libinfiniselect`, with Infinifolder's provider optional. Reusable
-audio processing may use `libinfinisound` through its public API.
+project. Use libinfiniselect for asset selection and export; the library may use
+Android SAF internally as a fallback. Infinifolder's provider remains optional.
+Reusable audio processing may use libinfinisound through its public API.
 
 No sequencing engine, project format, or DAW workflow is implemented in this
 placeholder.
